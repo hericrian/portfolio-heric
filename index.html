@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Héric Rían dos Santos Pereira · Desenvolvedor</title>
+  <meta name="description" content="Héric Rían dos Santos Pereira, desenvolvedor full-stack em Novo Cabrais, RS. Projetos: Sicoobinho, EasyFoot, HR Games e IntelliGym.">
+  <meta name="author" content="Héric Rían dos Santos Pereira">
+  <link rel="canonical" href="https://hericrian.github.io/portfolio-heric/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://hericrian.github.io/portfolio-heric/">
+  <meta property="og:title" content="Héric Rían dos Santos Pereira · Desenvolvedor">
+  <meta property="og:description" content="Desenvolvedor full-stack. Projetos: Sicoobinho, EasyFoot, HR Games e IntelliGym.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23111827'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #1c1c1a;
+      --muted: #5f5e58;
+      --faint: #8a8880;
+      --line: #e4e1d8;
+      --accent: #0b6b5d;
+      --code-bg: #f1efe8;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161614;
+        --text: #e9e7e1;
+        --muted: #aeaba2;
+        --faint: #85827a;
+        --line: #2e2d29;
+        --accent: #4fc2ad;
+        --code-bg: #22221f;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: .5rem .8rem; border: 1px solid var(--line); }
+
+    .page { max-width: 760px; margin: 0 auto; padding: 4.5rem 1.5rem 3rem; }
+
+    header { margin-bottom: 3.5rem; }
+    h1 { font-family: var(--serif); font-weight: 400; font-size: 2.3rem; line-height: 1.2; letter-spacing: -.01em; }
+    .role { color: var(--muted); font-size: 1.1rem; margin-top: .35rem; }
+    .intro { margin-top: 1.5rem; max-width: 640px; }
+    .contacts { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.4rem; font-size: .95rem; }
+    .contacts li { list-style: none; }
+
+    nav.toc { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: .7rem 0; margin-bottom: 3.5rem; font-size: .92rem; }
+    nav.toc a { color: var(--muted); text-decoration: none; }
+    nav.toc a:hover { color: var(--text); }
+
+    section { margin-bottom: 3.8rem; }
+    h2 { font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin-bottom: 1.4rem; }
+    h3 { font-size: 1.15rem; font-weight: 600; line-height: 1.35; }
+    p + p { margin-top: .9rem; }
+
+    .meta { color: var(--faint); font-size: .9rem; }
+    .muted { color: var(--muted); }
+
+    /* Sicoobinho */
+    .case h3 { font-family: var(--serif); font-weight: 400; font-size: 1.7rem; }
+    .case .meta { margin: .3rem 0 1.2rem; }
+    .case h4 { font-size: 1rem; font-weight: 600; margin: 1.8rem 0 .5rem; }
+    .case ul { padding-left: 1.2rem; }
+    .case li + li { margin-top: .4rem; }
+    .figure { margin-top: 1.8rem; border: 1px solid var(--line); padding: 1rem 1.1rem; font-size: .92rem; }
+    .figure table { width: 100%; border-collapse: collapse; }
+    .figure th, .figure td { text-align: left; vertical-align: top; padding: .55rem .6rem .55rem 0; border-top: 1px solid var(--line); }
+    .figure tr:first-child th, .figure tr:first-child td { border-top: 0; }
+    .figure th { font-weight: 600; width: 34%; white-space: nowrap; }
+    .figure td { color: var(--muted); }
+    .case .links { margin-top: 1.4rem; font-size: .95rem; }
+
+    /* Lista de projetos */
+    .projects { list-style: none; }
+    .projects > li { padding: 1.4rem 0; border-top: 1px solid var(--line); }
+    .projects > li:first-child { border-top: 0; padding-top: 0; }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+    .projects p { margin-top: .4rem; }
+    .stack { color: var(--faint); font-size: .88rem; margin-top: .45rem; }
+    .links { display: flex; gap: 1.1rem; flex-wrap: wrap; font-size: .92rem; margin-top: .5rem; }
+
+    /* Habilidades */
+    dl.skills { display: grid; grid-template-columns: 170px 1fr; gap: .7rem 1.2rem; }
+    dl.skills dt { font-weight: 600; }
+    dl.skills dd { color: var(--muted); }
+
+    /* Experiência */
+    .jobs { list-style: none; }
+    .jobs > li { display: grid; grid-template-columns: 170px 1fr; gap: 1.2rem; padding: 1.2rem 0; border-top: 1px solid var(--line); }
+    .jobs > li:first-child { border-top: 0; padding-top: 0; }
+    .jobs ul { padding-left: 1.1rem; color: var(--muted); margin-top: .35rem; }
+    .simple { list-style: none; }
+    .simple li { padding: .3rem 0; }
+    .simple li span { color: var(--faint); }
+
+    footer { border-top: 1px solid var(--line); padding-top: 1.3rem; color: var(--faint); font-size: .88rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+
+    @media (max-width: 620px) {
+      body { font-size: 16px; }
+      .page { padding-top: 2.8rem; }
+      h1 { font-size: 1.9rem; }
+      dl.skills, .jobs > li { grid-template-columns: 1fr; gap: .2rem; }
+      dl.skills dd { margin-bottom: .6rem; }
+      .figure th { white-space: normal; width: auto; }
+      .figure tr { display: block; padding: .5rem 0; border-top: 1px solid var(--line); }
+      .figure tr:first-child { border-top: 0; }
+      .figure th, .figure td { display: block; border: 0; padding: 0; }
+    }
+    @media print {
+      nav.toc, .skip { display: none; }
+      body { background: #fff; color: #000; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="page">
+
+  <header>
+    <h1>Héric Rían dos Santos Pereira</h1>
+    <p class="role">Desenvolvedor full-stack · Novo Cabrais, RS</p>
+    <p class="intro">
+      Estudo Sistemas de Informação na AMF e trabalho com análise de documentos em BPO.
+      Desenvolvo aplicações web com React, TypeScript e Python. O projeto em que mais
+      trabalhei é o Sicoobinho, um assistente que ajuda operadores do Sicoob a consultar
+      o regramento interno e a conferir documentos.
+    </p>
+    <ul class="contacts">
+      <li><a href="mailto:hericrianm@gmail.com">hericrianm@gmail.com</a></li>
+      <li><a href="tel:+5551980512924">(51) 9 8051-2924</a></li>
+      <li><a href="https://github.com/hericrian">github.com/hericrian</a></li>
+    </ul>
+  </header>
+
+  <nav class="toc" aria-label="Seções">
+    <a href="#projetos">Projetos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#experiencia">Experiência</a>
+    <a href="#formacao">Formação</a>
+  </nav>
+
+  <main id="conteudo">
+
+    <section id="projetos" aria-labelledby="projetos-t">
+      <h2 id="projetos-t">Projetos</h2>
+
+      <article class="case" id="sicoobinho" aria-labelledby="sicoobinho-t">
+        <h3 id="sicoobinho-t">Sicoobinho</h3>
+        <p class="meta">Aplicação web de uso interno · em produção · código privado</p>
+
+        <p>
+          As regras que orientam o atendimento no Sicoob ficavam espalhadas em dezenas de
+          cadernos do OneNote. Durante um atendimento, achar a regra certa levava tempo, e a
+          conferência de documentos contra o checklist de cada fluxo era feita à mão.
+        </p>
+        <p>
+          O Sicoobinho indexa esse regramento e responde às perguntas dos colaboradores
+          indicando de onde tirou a resposta. Também confere documentos anexados (notas
+          fiscais, comprovantes, certidões) contra as regras do fluxo e encaminha para um
+          analista o que precisa de revisão humana.
+        </p>
+
+        <h4>O que a aplicação faz</h4>
+        <ul>
+          <li>Chat sobre o regramento, com resposta em streaming, citação da fonte, anexos de imagem e PDF, ditado por voz e exportação da conversa em PDF.</li>
+          <li>Análise de documentos: identifica o fluxo, carrega o checklist e os prazos daquele fluxo e devolve aceito, recusado ou "verificar".</li>
+          <li>Validação de assinatura digital ICP-Brasil (PAdES) no próprio servidor.</li>
+          <li>Contador de fluxos com metas por perfil e importação do relatório de volume a partir de print ou PDF.</li>
+          <li>Fila de suporte: a resposta do analista volta para a conversa de origem.</li>
+          <li>Painel de administração com uso e custo da IA, feedbacks e edição da base de conhecimento.</li>
+        </ul>
+
+        <h4>Como foi construído</h4>
+        <p>
+          O frontend é uma PWA em React e TypeScript. A API é em Python com FastAPI e usa o
+          Gemini com function calling: o modelo decide quando buscar no regramento, quando
+          consultar alterações recentes e quando usar uma calculadora. A busca é feita por
+          embeddings em PostgreSQL com pgvector, no Supabase, que também cuida de
+          autenticação, arquivos e atualizações em tempo real.
+        </p>
+        <p>
+          O acesso é liberado por pedido, com confirmação por e-mail e aprovação de um
+          administrador, e há autenticação em dois fatores. As tabelas usam RLS, a API valida
+          o JWT e limita o uso diário de IA por pessoa. Se o servidor principal não responde,
+          o frontend passa a usar um backend reserva com o mesmo código.
+        </p>
+
+        <div class="figure" role="region" aria-label="Resumo técnico do Sicoobinho">
+          <table>
+            <tr><th scope="row">Frontend</th><td>React 19, TypeScript, Vite, PWA, React Router, Vitest</td></tr>
+            <tr><th scope="row">Backend</th><td>Python 3.11, FastAPI, google-genai, pyHanko, PyMuPDF, pytest</td></tr>
+            <tr><th scope="row">Dados</th><td>Supabase: PostgreSQL com pgvector, Auth, Storage e Realtime</td></tr>
+            <tr><th scope="row">Operação</th><td>Vercel, Cloudflare Tunnel, Render como reserva, Sentry</td></tr>
+            <tr><th scope="row">Minha parte</th><td>Desenvolvedor principal, autor de mais de 1.200 dos cerca de 1.280 commits. Duas outras pessoas contribuíram.</td></tr>
+          </table>
+        </div>
+
+        <p class="links"><a href="https://www.sicoobinho.online">sicoobinho.online</a> <span class="meta">(acesso restrito)</span></p>
+      </article>
+    </section>
+
+    <section aria-labelledby="outros-t">
+      <h2 id="outros-t">Outros projetos</h2>
+      <ul class="projects">
+        <li>
+          <div class="row"><h3>EasyFoot</h3><span class="meta">PWA · em produção</span></div>
+          <p>Organiza a pelada a partir da lista do WhatsApp. Lê a lista colada ou um print (OCR no navegador), sorteia times equilibrados ou faz draft com capitães, marca placar e gols ao vivo e mantém um ranking por grupo que pode ser consultado de qualquer aparelho. Cada partida tem um link público em que os jogadores confirmam presença sem criar conta.</p>
+          <p class="stack">React, TypeScript, Cloudflare Pages Functions, D1, Firebase Auth, Web Push, tesseract.js</p>
+          <p class="links"><a href="https://easyfoot.pages.dev">easyfoot.pages.dev</a><a href="https://github.com/hericrian/easyfoot">código</a></p>
+        </li>
+        <li>
+          <div class="row"><h3>HR Games</h3><span class="meta">Web · em produção</span></div>
+          <p>Portal de jogos multiplayer no navegador, com salas entre amigos, um jogo de tiro em primeira pessoa em 3D, futebol 2D e ranking. Funciona com teclado e mouse, controle ou tela de toque.</p>
+          <p class="stack">Node.js, React, TypeScript, Three.js, Socket.IO, PostgreSQL, Redis, Docker</p>
+          <p class="links"><a href="https://hrgames.online">hrgames.online</a></p>
+        </li>
+        <li>
+          <div class="row"><h3>IntelliGym</h3><span class="meta">PWA · em produção</span></div>
+          <p>Aplicativo de treino com catálogo de exercícios, histórico sincronizado por conta e um coach que acompanha a execução do movimento pela câmera. A API roda em Cloudflare Workers com banco D1; a versão mobile em Expo está em desenvolvimento.</p>
+          <p class="stack">React, Vite, Cloudflare Workers, D1, Firebase Auth, Expo</p>
+          <p class="links"><a href="https://intelligym.pages.dev">intelligym.pages.dev</a><a href="https://github.com/hericrian/IntelliGym">código</a></p>
+        </li>
+        <li>
+          <div class="row"><h3>Estação Cofre IoT</h3><span class="meta">Trabalho de IoT · AMF</span></div>
+          <p>ESP32 com sensor DHT22 que envia leituras a um Cloudflare Worker. As mensagens usam TLS com certificado validado, API key, assinatura HMAC-SHA256 com proteção contra replay e cifragem AES-128-GCM no MQTT.</p>
+          <p class="stack">ESP32, C++, MQTT, Cloudflare Workers, D1</p>
+          <p class="links"><a href="https://github.com/hericrian/IoT-Estacao-Cofre-AMF-2026-02">código</a></p>
+        </li>
+        <li>
+          <div class="row"><h3>Monitoramento de sala</h3><span class="meta">Trabalho de IoT · AMF</span></div>
+          <p>ESP32 com sensor de presença (PIR) e de luminosidade (LDR) que registra a ocupação da sala e a luz acesa sem ninguém, com consultas por hora numa API em Cloudflare Worker.</p>
+          <p class="stack">ESP32, C++, Wokwi, Cloudflare Workers, D1</p>
+          <p class="links"><a href="https://github.com/hericrian/IoT---Monitoramento-de-Sala-PIR-LDR-Cloudflare-D1-">código</a></p>
+        </li>
+        <li>
+          <div class="row"><h3>Testes DAST com OWASP ZAP</h3><span class="meta">Trabalho de segurança · AMF</span></div>
+          <p>Uma API FastAPI com falhas de propósito (SQL injection, XSS refletido, dados expostos, cabeçalhos ausentes), a versão corrigida e a varredura do OWASP ZAP rodando no GitHub Actions.</p>
+          <p class="stack">Python, FastAPI, OWASP ZAP, GitHub Actions</p>
+          <p class="links"><a href="https://github.com/hericrian/dast">código</a></p>
+        </li>
+        <li>
+          <div class="row"><h3>Controle de acesso RFID</h3><span class="meta">Protótipo</span></div>
+          <p>Leitura de cartões RFID, validação por API, registro dos acessos em nuvem e uma tela web que mostra as entradas em tempo real.</p>
+          <p class="stack">ESP32, Raspberry Pi, Node.js, MongoDB Atlas</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="habilidades" aria-labelledby="habilidades-t">
+      <h2 id="habilidades-t">Habilidades</h2>
+      <dl class="skills">
+        <dt>Linguagens</dt><dd>TypeScript, JavaScript, Python, SQL, C++ (Arduino), Java</dd>
+        <dt>Frontend</dt><dd>React, Vite, PWA e service workers, Three.js</dd>
+        <dt>Backend</dt><dd>FastAPI, Node.js, Socket.IO, Cloudflare Workers e Pages Functions</dd>
+        <dt>Dados</dt><dd>PostgreSQL, Supabase, pgvector, Cloudflare D1, Redis, MongoDB, Firebase Auth</dd>
+        <dt>IA</dt><dd>API do Gemini, busca por embeddings (RAG), function calling, OCR</dd>
+        <dt>Ferramentas</dt><dd>Git, GitHub Actions, Docker, Vercel, Render, Sentry, Vitest, pytest</dd>
+        <dt>IoT</dt><dd>ESP32, MQTT, Wokwi</dd>
+      </dl>
+    </section>
+
+    <section id="experiencia" aria-labelledby="experiencia-t">
+      <h2 id="experiencia-t">Experiência</h2>
+      <ul class="jobs">
+        <li>
+          <div class="meta">2024 – atual</div>
+          <div>
+            <h3>Assistente de BPO I · Meta</h3>
+            <p class="meta">Recanto Maestro, RS</p>
+            <ul>
+              <li>Análise e validação de documentos fiscais.</li>
+              <li>Padronização de fluxos operacionais.</li>
+              <li>Desenvolvimento de ferramenta interna com IA para análise de documentos.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="meta">2022 – 2024</div>
+          <div>
+            <h3>Cargo em comissão, setor administrativo · Prefeitura de Novo Cabrais</h3>
+            <ul>
+              <li>Redação e revisão de documentos oficiais e contratos.</li>
+              <li>Compras e contas a pagar.</li>
+              <li>Atendimento ao público e apoio às secretarias de Obras e Agricultura.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="meta">mar. – ago. 2022</div>
+          <div>
+            <h3>Estagiário · Fundação Antonio Meneghetti</h3>
+            <ul>
+              <li>Atendimento, apoio comercial e organização de eventos.</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="formacao" aria-labelledby="formacao-t">
+      <h2 id="formacao-t">Formação</h2>
+      <ul class="simple">
+        <li>Sistemas de Informação, Antonio Meneghetti Faculdade <span>· em andamento</span></li>
+        <li>Técnico em Administração, IFSul</li>
+      </ul>
+
+      <h2 style="margin-top:2.4rem">Cursos</h2>
+      <ul class="simple">
+        <li>Backend de Alta Disponibilidade com Microsserviços <span>· AMF</span></li>
+        <li>ABAP Programming on SAP BTP <span>· SAP</span></li>
+        <li>Inteligência Artificial e Inovação <span>· AMF</span></li>
+        <li>UX/UI Design e Acessibilidade <span>· AMF</span></li>
+        <li>Programação Orientada a Objetos e TypeORM <span>· Udemy</span></li>
+        <li>Code Race 24, Tendências em Tecnologia, In Law Experience <span>· AMF</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Héric Rían dos Santos Pereira</span>
+    <span>Atualizado em dezembro de 2026</span>
+  </footer>
+</div>
+</body>
+</html>
